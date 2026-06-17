@@ -1,7 +1,7 @@
 # Welcome to the ts wiki!
 ## What is ts?
 ts is a package manager for CraftOS, the system used in the ComputerCraft Minecraft mod.
-For a usage guide, check out the [readme](https://github.com/TunaAlert/ts/blob/main/README.md) file.
+For a usage guide, check out the [readme](https://github.com/TunaAlert/ts/blob/main/README.md) file or the [[ts]] page.
 
 ## Repositories
 ts offers configuration to add a number of repositories, from which programs can be downloaded. When an install command is issued without a repository being specified, ts will search the configured repositories for the program. If more than one repository contains a program with the given name, ts will use the one that was added to the config first. As of version 1.0 there is no dedicated command to reorder the repository list. You can remove and re-add repositories to move them to the bottom of the list, or edit the [[config.yaml|ts#the-configyaml-file]] file.
