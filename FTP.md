@@ -104,6 +104,8 @@ The program will request for a file to be deleted from the server.
 #### Returns
 - *number* The status (see [constants](.#Constants))
 
+***
+
 ### host
 The program will yield and act as a host listening for requests. Access can be restricted to a certain directory and permissions can be set to read-only or write-only if desired.
 
@@ -111,6 +113,8 @@ The program will yield and act as a host listening for requests. Access can be r
 - **folder**: *string* A path to the folder that access should be restricted to. If this folder doesn't exist, it will be created on the first push or pushdir request. If omitted, will default to the current working directory.
 - **readperm**: *boolean* If true, read permissions will be granted. If omitted, it will default to true.
 - **writeperm**: *boolean* If true, write permissions will be granted. If omitted, it will default to true.
+
+***
 
 ### list
 The program will request a list of files on the server. The list will be non-recursive.
@@ -122,6 +126,8 @@ The program will request a list of files on the server. The list will be non-rec
 #### Returns
 - *number* The status (see [constants](.#Constants))
 - *nil* **or** *table* A list of strings representing file and directory names. All directories in this list will end in a "/" character.
+
+***
 
 ### pull
 The program will request to download a file from the server.
@@ -135,6 +141,8 @@ The program will request to download a file from the server.
 - *number* The status (see [constants](.#Constants))
 - *nil* **or** *string* The server response if status is UNKNOWN_RESPONSE or the deny reason if status is ACCESS_DENIED
 
+***
+
 ### pulldir
 The program will request to recursively download the files in a directory from the server.
 
@@ -145,6 +153,8 @@ The program will request to recursively download the files in a directory from t
 
 #### Returns
 - *table* A list of how often each status was returned (see [constants](.#Constants)). The status code will be the key, the count the value.
+
+***
 
 ### push
 The program will request to upload a file to the server.
@@ -157,6 +167,8 @@ The program will request to upload a file to the server.
 #### Returns
 - *number* The status (see [constants](.#Constants))
 - *nil* **or** *string* The server response if status is UNKNOWN_RESPONSE or the deny reason if status is ACCESS_DENIED
+
+***
 
 ### pushdir
 The program will request to recursively upload the files in a directory to the server.
