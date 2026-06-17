@@ -1,3 +1,6 @@
+# Setting up
+To install ts on your device, run `pastebin get ASbu8DXY programs/ts.lua`. To complete the setup, run `programs/ts.lua update`. You can confirm a successful installation by running `ts`.
+
 # Commands
 ## ts install
 Used to install programs. You may specify a repository to fetch the program one, or omit it to fetch from a configured repo. This command will also run a file in the startup folder if the program contains one. If more than one such file is specified, then the last specified one is run.
