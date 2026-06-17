@@ -153,6 +153,8 @@ The program will request to recursively download the files in a directory from t
 
 #### Returns
 - *table* A list of how often each status was returned (see [constants](.#Constants)). The status code will be the key, the count the value.
+or
+- *number* A status if the file list couldn't be retrieved.
 
 ***
 
