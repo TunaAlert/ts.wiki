@@ -4,7 +4,7 @@ ts is a package manager for CraftOS, the system used in the ComputerCraft Minecr
 For a usage guide, check out the [readme](https://github.com/TunaAlert/ts/blob/main/README.md) file.
 
 ## Repositories
-ts offers configuration to add a number of repositories, from which programs can be downloaded. When an install command is issued without a repository being specified, ts will search the configured repositories for the program. If more than one repository contains a program with the given name, ts will use the one that was added to the config first. As of version 1.0 there is no dedicated command to reorder the repository list. You can remove and re-add repositories to move them to the bottom of the list, or edit the [[config.yaml|TS-config]] file.
+ts offers configuration to add a number of repositories, from which programs can be downloaded. When an install command is issued without a repository being specified, ts will search the configured repositories for the program. If more than one repository contains a program with the given name, ts will use the one that was added to the config first. As of version 1.0 there is no dedicated command to reorder the repository list. You can remove and re-add repositories to move them to the bottom of the list, or edit the [[config.yaml|ts]] file.
 
 ## This repo
 This repository contains a selection of programs I wrote for CraftOS that you can easily install using ts. You can
