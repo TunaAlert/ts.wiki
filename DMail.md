@@ -98,7 +98,7 @@ DMail offer two ways of configuring it:
 | initialScreen |  | string | Controls the screen that is shown when opening DMail. Can be one of the following values: **list**: The message list (default). **compose**: the new message screen. **menu**: the main menu |
 
 # The API
-If you want to automate the fetching or sending of DMails, you can use the DMail api. It mirrors the SUCCESS, UNKNOWN_RESPONSE, NO_RESPONSE and ACCESS_DENIED constants from the [[FTP API|ftp]]. It also offers the following functions:
+If you want to automate the fetching or sending of DMails, you can use the DMail API. It mirrors the SUCCESS, UNKNOWN_RESPONSE, NO_RESPONSE and ACCESS_DENIED constants from the [[FTP API|ftp#the-api]]. It also offers the following functions:
 
 ## fetch
 Fetches mails for the used device from the given *server*. All messages and their attachments are stored at .data/dmail/inbox/ and .data/dmail/attachments and are then removed from the server. Returns a list of message objects as they are returned by the [openMail](.#openMail) function.
