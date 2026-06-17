@@ -32,7 +32,7 @@ end
 ```
 
 ### The program.yaml file
-For every program in your repo there must exist a ts/\<program\>.yaml file, where \<program\> is the name of your program as it will be referred to in the ts install command. The name should ideally not use whitespaces. Read more at [[program.yaml|program-yaml]]
+For every program in your repo there must exist a ts/\<program\>.yaml file, where \<program\> is the name of your program as it will be referred to in the ts install command. The name should ideally not use whitespaces. Read more at [[program.yaml|ts#the-programyaml-files]]
 
 ## Programs
 A number of ts compatible programs are hosted in this repo. Feel free to install, use, modify and distribute them. If you do modify and/or distribute them, make sure to follow the conditions stated in the [license](https://github.com/TunaAlert/ts/blob/main/LICENSE).
