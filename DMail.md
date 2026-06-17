@@ -96,3 +96,59 @@ DMail offer two ways of configuring it:
 | mainServer | main server | number | The id of the ftp server that messages are posted to. This should be a positive integer. |
 | servers | lookup servers | list of numbers | A list of server ids. When the message list is opened, an ftp list request is sent to each of these servers to check if the user has new messages. In the UI, a maximum of 9 servers can be specified, but more can be added in the config.yaml file. The first entry is the main server by default. |
 | initialScreen |  | string | Controls the screen that is shown when opening DMail. Can be one of the following values: **list**: The message list (default). **compose**: the new message screen. **menu**: the main menu |
+
+# The API
+If you want to automate the fetching or sending of DMails, you can use the DMail api. It mirrors the SUCCESS, UNKNOWN_RESPONSE, NO_RESPONSE and ACCESS_DENIED constants from the [[FTP API|ftp]]. It also offers the following functions:
+
+## fetch
+Fetches mails for the used device from the given *server*. All messages and their attachments are stored at .data/dmail/inbox/ and .data/dmail/attachments and are then removed from the server. Returns a list of message objects as they are returned by the [openMail](.#openMail) function.
+
+### Arguments:
+- **server**: *number* the server to load mails from.
+
+### Returns
+- *table* A table of objects as they are returned by the [openMail](.#openMail) function.
+
+## fetchAttachments
+Fetches the *attachments* for the given *mail* from the given *server*, unless it exists locally.\
+For every given attachment, the function looks up if it exists locally. If it doesn't, the function retrieves it from the server. If the retrieval is successful, the attachment is deleted from the server.
+
+### Arguments
+- **server**: *number* the server to load attachments from.
+- **mail**: *string* the ID of the mail
+- **attachments**: *table* a list of strings that specify the file name of the attachment.
+
+## fetchLocal
+Fetches messages stored locally and returns them in a list.
+
+### Returns
+- *table* a list of objects as they are returned by the [openMail](.#openMail) function
+
+## openMail
+Opens a specified *mail* and returns an object with information on it. If the message was fetched from the *server*, the message will be stored locally and the remote file will be deleted.
+
+### Arguments
+- **server**: *number* the server to fetch the mail from. If 0, the message can only be loaded locally.
+- **mail**: *string* the ID of the mail to be opened.
+
+### Returns
+- *table*: An object containing the following fields:
+  - **attachments**: *table* a list of strings that specify an attachment filename
+  - **body**: *string* the body of the message, that is the text that was written in it
+  - **id**: *string* the given ID of the message
+  - **sender**: *number* the ID of the sender of the message
+  - **server**: *number* the server this mail was fetched from
+  - **subject**: *string* the subject line of the message
+
+## send
+Sends a message to the given *server*.
+
+### Arguments
+- **server**: *number* the ID of the server to send the message to.
+- **recipient**: *number* the ID of the recipient
+- **subject**: *string* The subject line
+- **body**: *string* The message body, that is the text to be displayed
+- **attachments**: *table* A list of strings specifying paths to files that should be uploaded as attachments
+
+### Returns
+- *table* A list of statuses. The first element specifies whether the mail file was sent successfully, each following element specifies whether each attachment was sent successfully. See [[FTP Statuses|ftp#statuses]] for more information.
