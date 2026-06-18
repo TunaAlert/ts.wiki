@@ -93,6 +93,14 @@ Requests must meet a few conditions to be valid.
 - On push and pull requests, the remote path must lead to an existing file.
 - On pushdir, pulldir and list requests, the path must lead to an existing directory.
 
+## Deny reasons
+When a host responds with ACCESS_DENIED, a reason will be given in form of a string. Here is a list of possible reasons and what they mean.
+- "forbidden": the remote path may refer to a file outside the hosted directory.
+- "permissions": the host doesn't grant permissions for the requested action.
+- "nonexistent": the file or directory in the remote path doesn't exist (read operations only).
+- "dir": the request tried to perform a file operation on a directory
+- "file": the request tried to perform a directory operation on a file
+
 ## Functions
 ### delete
 The program will request for a file to be deleted from the server.
