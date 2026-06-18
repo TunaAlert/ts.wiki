@@ -83,7 +83,7 @@ repositories:
 If you host your own repo, note that ts will only try to fetch files that are referred to in a hosted program and .yaml files in the ts/ folder.
 
 # The program.yaml files
-These files can be found at ts/\<program\>.yaml, where program is a string that should match the regular expression `/^[a-zA-Z](?:.?[a-zA-Z0-9-_]+)*$/` (i.e. ftp, my-own-program_1.5x, -_-, etc). These files store important information about the program.
+These files can be found at ts/\<program\>.yaml, where program is a string that should match the regular expression `/^[a-zA-Z](?:.?[a-zA-Z0-9-_]+)*$/` (i.e. ftp, my-own-program_1.5x, I-_-I, etc). These files store important information about the program.
 ## Structure
 ```yaml
 name: <The program display name>
