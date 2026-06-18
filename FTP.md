@@ -25,12 +25,12 @@ Here, *dir* is a path to a relative or absolute directory. By default, the curre
 Every action needs certain permissions from the host.
 | Action | Permissions required |
 | ------- | ------- |
-| list | read |
-| push | write |
-| pull | read |
-| pushdir | write |
-| pulldir | read |
 | delete | write |
+| list | read |
+| pull | read |
+| pulldir | read |
+| push | write |
+| pushdir | write |
 
 ## ftp list
 The program will request a list of files on the server. The list will be non-recursive. If the host doesn't offer read permissions, the directory doesn't exist or the remote path is [invalid](.#Requests), the server will deny the request.
