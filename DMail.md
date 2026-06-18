@@ -25,6 +25,12 @@ Restart the computer. The console will tell you what the server ID is. You can t
 If you haven't already, install DMail by running `ts install dmail`.\
 When launching DMail for the first time, you will see the config screen. Here, you have to enter a main server ID. This is the server your messages will be sent to.
 
+## The new message notification
+You might want to get notifications if you have unread messages. DMail doesn't offer a directly accessible solution for this, but ships with a script that can be run at startup. To get notifications for new messages when you start the device, edit any startup file (i.e. startup.lua) and add the following code:
+```lua
+shell.run("/programs/dmail/unread_notification.lua")
+```
+
 # The UI
 The DMail program runs entirely on UI. To navigate the UI, use the arrow keys and press enter to click a button. In advanced computers, you can also navigate the UI using your mouse. In number fields, you can type digits to change the number, press backspace to delete the last digit or press delete to set the number to zero, or if it's a list to delete the element.
 
