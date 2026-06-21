@@ -63,7 +63,7 @@ To find the names for the owner, repo and branch fields, look at the github url.
 #### Url
 `-url <url>`
 Any file in this repo is accessible at \<url\>/\<file path\>. For example, this repo could be added with
-`ts config repo-add -url https://github.com/TunaAlert/ts/blob/main`. Make sure there is no slash at the end or the url may not resolve.
+`ts config repo-add -url https://raw.githubusercontent.com/TunaAlert/ts/refs/heads/main`. Make sure there is no slash at the end or the url may not resolve.
 
 # The config.yaml file
 This file can be found under the path *.data/ts/config.yaml*. This file stores the configured repositories.
